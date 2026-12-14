@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "MetaScrub",
+    "slug": "metascrub",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.example.metascrub",
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "Choose photos to remove hidden metadata from.",
+        "NSPhotoLibraryAddUsageDescription": "Save the cleaned copy to your photos."
+      }
+    },
+    "android": { "package": "com.example.metascrub" },
+    "plugins": [
+      ["expo-image-picker", { "photosPermission": "Choose photos to remove hidden metadata from." }],
+      ["expo-media-library", { "photosPermission": "Choose photos to clean.", "savePhotosPermission": "Save the cleaned copy to your photos." }]
+    ]
+  }
+}
